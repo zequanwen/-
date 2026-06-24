@@ -1,0 +1,5 @@
+[
+  { "id": "computer_basics", "file": "computer_basics.json", "name": "计算机基础" },
+  { "id": "python_basics", "file": "python_basics.json", "name": "Python基础" },
+  { "id": "safety_production", "file": "safety_production.json", "name": "安全生产知识" }
+]

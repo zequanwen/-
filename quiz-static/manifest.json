@@ -1,0 +1,10 @@
+{
+  "name": "刷题宝",
+  "short_name": "刷题宝",
+  "description": "在线刷题练习与模拟考试",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "icons": []
+}

@@ -1,0 +1,131 @@
+{
+  "name": "计算机基础",
+  "description": "计算机基础知识题库 - 示例",
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "question": "计算机的中央处理器是什么的缩写？",
+      "options": {
+        "A": "Central Processing Unit",
+        "B": "Computer Personal Unit",
+        "C": "Central Process Unit",
+        "D": "Control Processing Unit"
+      },
+      "answer": "A",
+      "explanation": "CPU 是 Central Processing Unit（中央处理器）的缩写，是计算机的核心计算部件。",
+      "category": "硬件基础"
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "question": "下列哪个不是操作系统？",
+      "options": {
+        "A": "Windows",
+        "B": "Linux",
+        "C": "Photoshop",
+        "D": "macOS"
+      },
+      "answer": "C",
+      "explanation": "Photoshop 是图像处理软件，不是操作系统。Windows、Linux、macOS 都是操作系统。",
+      "category": "操作系统"
+    },
+    {
+      "id": 3,
+      "type": "multi",
+      "question": "下列哪些是编程语言？",
+      "options": {
+        "A": "Python",
+        "B": "HTML",
+        "C": "Java",
+        "D": "CSS"
+      },
+      "answer": "AC",
+      "explanation": "Python 和 Java 是编程语言；HTML 是标记语言，CSS 是样式表语言，严格来说不属于编程语言。",
+      "category": "编程基础"
+    },
+    {
+      "id": 4,
+      "type": "judge",
+      "question": "RAM 断电后数据会丢失。",
+      "options": {"T": "正确", "F": "错误"},
+      "answer": "T",
+      "explanation": "RAM（随机存取存储器）是易失性存储器，断电后数据会丢失。ROM 则不会。",
+      "category": "硬件基础"
+    },
+    {
+      "id": 5,
+      "type": "judge",
+      "question": "HTTP 是一种超文本传输协议。",
+      "options": {"T": "正确", "F": "错误"},
+      "answer": "T",
+      "explanation": "HTTP 全称 HyperText Transfer Protocol，即超文本传输协议，是 Web 通信的基础协议。",
+      "category": "网络基础"
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "question": "IP 地址 192.168.1.1 属于哪类地址？",
+      "options": {
+        "A": "A 类地址",
+        "B": "B 类地址",
+        "C": "C 类地址",
+        "D": "D 类地址"
+      },
+      "answer": "C",
+      "explanation": "192.168.x.x 是 C 类私有地址范围（192.168.0.0 ~ 192.168.255.255）。",
+      "category": "网络基础"
+    },
+    {
+      "id": 7,
+      "type": "multi",
+      "question": "下列哪些是 Python 的数据类型？",
+      "options": {
+        "A": "list",
+        "B": "tuple",
+        "C": "array",
+        "D": "dict"
+      },
+      "answer": "ABD",
+      "explanation": "list、tuple、dict 是 Python 内置数据类型。array 需要通过 array 模块引入，不是内置基本数据类型。",
+      "category": "编程基础"
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "question": "一个字节（Byte）等于多少位（bit）？",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "16",
+        "D": "32"
+      },
+      "answer": "B",
+      "explanation": "1 Byte = 8 bit，这是计算机中最基本的存储单位换算。",
+      "category": "硬件基础"
+    },
+    {
+      "id": 9,
+      "type": "judge",
+      "question": "Linux 是开源操作系统。",
+      "options": {"T": "正确", "F": "错误"},
+      "answer": "T",
+      "explanation": "Linux 内核遵循 GPL 协议开源，任何人都可以查看、修改和分发源代码。",
+      "category": "操作系统"
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "question": "下列哪个端口号默认用于 HTTPS？",
+      "options": {
+        "A": "80",
+        "B": "443",
+        "C": "8080",
+        "D": "21"
+      },
+      "answer": "B",
+      "explanation": "HTTPS 默认使用 443 端口，HTTP 默认使用 80 端口。",
+      "category": "网络基础"
+    }
+  ]
+}

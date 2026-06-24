@@ -1,0 +1,9 @@
+题型,题目,选项A,选项B,选项C,选项D,答案,解析,分类
+单选,Python中用于输出内容的函数是？,print(),echo(),console.log(),printf(),A,print() 是 Python 的内置输出函数,编程基础
+单选,下列哪个是 Python 的列表方法？,append(),push(),add(),insert(),A,append() 用于在列表末尾添加元素,编程基础
+多选,Python 中哪些是不可变数据类型？,字符串,列表,元组,字典,AC,字符串和元组不可变，列表和字典可变,编程基础
+判断,Python 是一种解释型语言。,正确,错误,,,T,Python 是解释型语言，代码由解释器逐行执行,编程基础
+单选,Python 中文件的读取模式 'r' 表示什么？,只读,写入,追加,二进制,A,'r' 模式表示以只读方式打开文件,文件操作
+判断,Python 中 == 运算符比较的是对象的内存地址。,正确,错误,,,F,== 比较的是值，is 比较的是内存地址,编程基础
+多选,下列哪些是 Python 的循环语句？,for,while,do-while,loop,AB,Python 只有 for 和 while 两种循环，没有 do-while,编程基础
+单选,Python 中定义函数使用哪个关键字？,function,def,func,define,B,Python 使用 def 关键字定义函数,编程基础

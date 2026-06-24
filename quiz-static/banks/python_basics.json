@@ -1,0 +1,114 @@
+{
+  "name": "题库模板",
+  "description": "从 题库模板.csv 导入的题库",
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "question": "Python中用于输出内容的函数是？",
+      "answer": "A",
+      "explanation": "print() 是 Python 的内置输出函数",
+      "category": "编程基础",
+      "options": {
+        "A": "print()",
+        "B": "echo()",
+        "C": "console.log()",
+        "D": "printf()"
+      }
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "question": "下列哪个是 Python 的列表方法？",
+      "answer": "A",
+      "explanation": "append() 用于在列表末尾添加元素",
+      "category": "编程基础",
+      "options": {
+        "A": "append()",
+        "B": "push()",
+        "C": "add()",
+        "D": "insert()"
+      }
+    },
+    {
+      "id": 3,
+      "type": "multi",
+      "question": "Python 中哪些是不可变数据类型？",
+      "answer": "AC",
+      "explanation": "字符串和元组不可变，列表和字典可变",
+      "category": "编程基础",
+      "options": {
+        "A": "字符串",
+        "B": "列表",
+        "C": "元组",
+        "D": "字典"
+      }
+    },
+    {
+      "id": 4,
+      "type": "judge",
+      "question": "Python 是一种解释型语言。",
+      "answer": "T",
+      "explanation": "Python 是解释型语言，代码由解释器逐行执行",
+      "category": "编程基础",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      }
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "question": "Python 中文件的读取模式 'r' 表示什么？",
+      "answer": "A",
+      "explanation": "'r' 模式表示以只读方式打开文件",
+      "category": "文件操作",
+      "options": {
+        "A": "只读",
+        "B": "写入",
+        "C": "追加",
+        "D": "二进制"
+      }
+    },
+    {
+      "id": 6,
+      "type": "judge",
+      "question": "Python 中 == 运算符比较的是对象的内存地址。",
+      "answer": "F",
+      "explanation": "== 比较的是值，is 比较的是内存地址",
+      "category": "编程基础",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      }
+    },
+    {
+      "id": 7,
+      "type": "multi",
+      "question": "下列哪些是 Python 的循环语句？",
+      "answer": "AB",
+      "explanation": "Python 只有 for 和 while 两种循环，没有 do-while",
+      "category": "编程基础",
+      "options": {
+        "A": "for",
+        "B": "while",
+        "C": "do-while",
+        "D": "loop"
+      }
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "question": "Python 中定义函数使用哪个关键字？",
+      "answer": "B",
+      "explanation": "Python 使用 def 关键字定义函数",
+      "category": "编程基础",
+      "options": {
+        "A": "function",
+        "B": "def",
+        "C": "func",
+        "D": "define"
+      }
+    }
+  ]
+}
